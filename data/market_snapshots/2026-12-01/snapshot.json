@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "targetDate": "2026-12-01",
+  "collectedAt": "2026-12-01T09:16:12.654328+05:30",
+  "provider": "NSE India",
+  "status": "partial",
+  "datasets": {
+    "indices": {
+      "sourceUrl": "https://www.nseindia.com/api/allIndices",
+      "rows": [
+        {
+          "name": "NIFTY 50",
+          "close": 25949.65,
+          "pct": -0.77,
+          "advances": 17.0,
+          "declines": 32.0,
+          "unchanged": 1.0,
+          "asOf": "2026-12-01"
+        },
+        {
+          "name": "NIFTY BANK",
+          "close": 64073.45,
+          "pct": -1.1,
+          "advances": 2.0,
+          "declines": 12.0,
+          "unchanged": 0.0,
+          "asOf": "2026-12-01"
+        },
+        {
+          "name": "NIFTY FINANCIAL SERVICES",
+          "close": 28802.05,
+          "pct": -0.82,
+          "advances": 8.0,
+          "declines": 12.0,
+          "unchanged": 0.0,
+          "asOf": "2026-12-01"
+        },
+        {
+          "name": "NIFTY MIDCAP 100",
+          "close": 62714.75,
+          "pct": -0.42,
+          "advances": 45.0,
+          "declines": 55.0,
+          "unchanged": 0.0,
+          "asOf": "2026-12-01"
+        },
+        {
+          "name": "NIFTY SMALLCAP 100",
+          "close": 19738.25,
+          "pct": 0.4,
+          "advances": 63.0,
+          "declines": 36.0,
+          "unchanged": 1.0,
+          "asOf": "2026-12-01"
+        },
+        {
+          "name": "NIFTY AUTO",
+          "close": 28542.3,
+          "pct": -0.69,
+          "advances": 4.0,
+          "declines": 11.0,
+          "unchanged": 0.0,
+          "asOf": "2026-12-01"
+        },
+        {
+          "name": "NIFTY FMCG",
+          "close": 49440.7,
+          "pct": -0.39,
+          "advances": 6.0,
+          "declines": 8.0,
+          "unchanged": 1.0,
+          "asOf": "2026-12-01"
+        },
+        {
+          "name": "NIFTY IT",
+          "close": 32884.45,
+          "pct": -1.67,
+          "advances": 1.0,
+          "declines": 9.0,
+          "unchanged": 0.0,
+          "asOf": "2026-12-01"
+        },
+        {
+          "name": "NIFTY METAL",
+          "close": 12020.55,
+          "pct": 0.25,
+          "advances": 8.0,
+          "declines": 7.0,
+          "unchanged": 0.0,
+          "asOf": "2026-12-01"
+        },
+        {
+          "name": "NIFTY PHARMA",
+          "close": 29490.35,
+          "pct": -0.75,
+          "advances": 9.0,
+          "declines": 11.0,
+          "unchanged": 0.0,
+          "asOf": "2026-12-01"
+        },
+        {
+          "name": "NIFTY REALTY",
+          "close": 991.2,
+          "pct": 0.62,
+          "advances": 7.0,
+          "declines": 3.0,
+          "unchanged": 0.0,
+          "asOf": "2026-12-01"
+        },
+        {
+          "name": "NIFTY ENERGY",
+          "close": 37341.25,
+          "pct": -0.46,
+          "advances": 15.0,
+          "declines": 25.0,
+          "unchanged": 0.0,
+          "asOf": "2026-12-01"
+        }
+      ]
+    }
+  },
+  "errors": [
+    "nifty50: HTTP Error 404: Not Found",
+    "nifty50_alt: HTTP Error 404: Not Found",
+    "institutionalFlows: matching-date FII and DII rows unavailable",
+    "bhavcopy: HTTP Error 404: Not Found",
+    "bse_sensex_arch: HTTP Error 403: Forbidden",
+    "bse_sensex_live: HTTP Error 403: Forbidden"
+  ],
+  "diagnostics": {
+    "indices": {
+      "type": "dict",
+      "keys": [
+        "advances",
+        "data",
+        "dates",
+        "declines",
+        "timestamp",
+        "unchanged"
+      ],
+      "timestamp": "01-Dec-2026 09:15",
+      "rowKeys": [
+        "advances",
+        "chart30dPath",
+        "chart365dPath",
+        "chartTodayPath",
+        "date30dAgo",
+        "date365dAgo",
+        "declines",
+        "dy",
+        "high",
+        "index",
+        "indexSymbol",
+        "indicativeClose",
+        "key",
+        "last",
+        "low",
+        "oneMonthAgoVal",
+        "oneWeekAgo",
+        "oneWeekAgoVal",
+        "oneYearAgoVal",
+        "open",
+        "pb",
+        "pe",
+        "perChange30d",
+        "perChange365d",
+        "percentChange",
+        "previousClose",
+        "previousDay",
+        "previousDayVal",
+        "unchanged",
+        "variation",
+        "yearHigh",
+        "yearLow"
+      ],
+      "rowTimestamps": [],
+      "rows": 139
+    },
+    "institutionalFlows": {
+      "type": "list",
+      "rowKeys": [
+        "buyValue",
+        "category",
+        "date",
+        "netValue",
+        "sellValue"
+      ],
+      "rowTimestamps": [
+        "30-Nov-2026"
+      ],
+      "rows": 2
+    },
+    "nifty50list": {
+      "rows": 50,
+      "header": "Company Name,Industry,Symbol,Series,ISIN Code"
+    }
+  },
+  "raw": {
+    "/api/allIndices": {
+      "sha256": "25e16487b4daff22876fe7e34c17757c0ee2bdaddad55d95e1a5300f5af0f0d0",
+      "bytes": 114314
+    },
+    "/api/fiidiiTradeReact": {
+      "sha256": "d4fcf53d6458b8717c3b739c853007f02b0f27b8a1cd260f9b84d707e6981f90",
+      "bytes": 218
+    },
+    "nifty50list": {
+      "sha256": "f5ba4027d935ae72879d5c24bbebf0e8439ec8ed504ffdf4175fde69206244b3",
+      "bytes": 3344
+    }
+  }
+}
