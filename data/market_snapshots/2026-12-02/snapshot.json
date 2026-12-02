@@ -201,7 +201,7 @@
       "bytes": 114423
     },
     "/api/fiidiiTradeReact": {
-      "sha256": "dc6a9792cd5ab93d21a604e2761914775af5f933c8d77f183004820899797b7c",
+      "sha256": "d6cadb433d1d0cb138e5414fc03e7e95a6aa4b66645687e22fefd6c996e851bb",
       "bytes": 216
     },
     "nifty50list": {
@@ -223,6 +223,16 @@
         "nifty50: HTTP Error 404: Not Found",
         "nifty50_alt: HTTP Error 404: Not Found",
         "institutionalFlows: matching-date FII and DII rows unavailable",
+        "bse_sensex_arch: HTTP Error 403: Forbidden",
+        "bse_sensex_live: HTTP Error 403: Forbidden"
+      ]
+    },
+    {
+      "collectedAt": "2026-12-02T18:10:44.055892+05:30",
+      "added": [],
+      "errors": [
+        "nifty50: HTTP Error 404: Not Found",
+        "nifty50_alt: HTTP Error 404: Not Found",
         "bse_sensex_arch: HTTP Error 403: Forbidden",
         "bse_sensex_live: HTTP Error 403: Forbidden"
       ]
