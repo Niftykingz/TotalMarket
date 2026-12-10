@@ -209,5 +209,19 @@
       "sha256": "f5ba4027d935ae72879d5c24bbebf0e8439ec8ed504ffdf4175fde69206244b3",
       "bytes": 3344
     }
-  }
+  },
+  "reruns": [
+    {
+      "collectedAt": "2026-12-10T10:44:55.899175+05:30",
+      "added": [],
+      "errors": [
+        "nifty50: HTTP Error 404: Not Found",
+        "nifty50_alt: HTTP Error 404: Not Found",
+        "institutionalFlows: matching-date FII and DII rows unavailable",
+        "bhavcopy: HTTP Error 404: Not Found",
+        "bse_sensex_arch: HTTP Error 403: Forbidden",
+        "bse_sensex_live: HTTP Error 403: Forbidden"
+      ]
+    }
+  ]
 }
