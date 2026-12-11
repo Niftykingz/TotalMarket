@@ -222,6 +222,18 @@
         "bse_sensex_arch: HTTP Error 403: Forbidden",
         "bse_sensex_live: HTTP Error 403: Forbidden"
       ]
+    },
+    {
+      "collectedAt": "2026-12-11T12:48:10.756787+05:30",
+      "added": [],
+      "errors": [
+        "nifty50: HTTP Error 404: Not Found",
+        "nifty50_alt: HTTP Error 404: Not Found",
+        "institutionalFlows: matching-date FII and DII rows unavailable",
+        "bhavcopy: HTTP Error 404: Not Found",
+        "bse_sensex_arch: HTTP Error 403: Forbidden",
+        "bse_sensex_live: HTTP Error 403: Forbidden"
+      ]
     }
   ]
 }
