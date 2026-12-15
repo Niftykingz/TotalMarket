@@ -215,6 +215,10 @@
     "bse_sensex_arch": {
       "sha256": "6c5f836e6ec3d342ca468ae7d77eb33d9e9baff40797c9ea78c9435ae03157fb",
       "bytes": 12
+    },
+    "bhavcopy": {
+      "sha256": "7b43f6710d583236a6a2b1031408c39795c7aac0688f380126f267490b029329",
+      "bytes": 642768
     }
   },
   "reruns": [
@@ -226,6 +230,18 @@
         "nifty50_alt: HTTP Error 404: Not Found",
         "institutionalFlows: matching-date FII and DII rows unavailable",
         "bhavcopy: HTTP Error 404: Not Found",
+        "bse_sensex_live: Expecting value: line 3 column 1 (char 4)"
+      ]
+    },
+    {
+      "collectedAt": "2026-12-15T17:11:30.161299+05:30",
+      "added": [
+        "bhavcopy"
+      ],
+      "errors": [
+        "nifty50: HTTP Error 404: Not Found",
+        "nifty50_alt: HTTP Error 404: Not Found",
+        "institutionalFlows: matching-date FII and DII rows unavailable",
         "bse_sensex_live: Expecting value: line 3 column 1 (char 4)"
       ]
     }
