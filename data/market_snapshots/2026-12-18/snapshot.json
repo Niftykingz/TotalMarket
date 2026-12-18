@@ -237,5 +237,16 @@
       "sha256": "86be25718d522eb20e657a2c1d3f4da9e9296467aaf28d8d58c171bc59e5f3d6",
       "bytes": 364
     }
-  }
+  },
+  "reruns": [
+    {
+      "collectedAt": "2026-12-18T23:33:02.780663+05:30",
+      "added": [],
+      "errors": [
+        "nifty50: HTTP Error 404: Not Found",
+        "nifty50_alt: HTTP Error 404: Not Found",
+        "bse_sensex_live: Expecting value: line 3 column 1 (char 4)"
+      ]
+    }
+  ]
 }
