@@ -1,0 +1,241 @@
+{
+  "schema": 1,
+  "targetDate": "2026-12-18",
+  "collectedAt": "2026-12-18T21:58:58.843147+05:30",
+  "provider": "NSE India",
+  "status": "partial",
+  "datasets": {
+    "indices": {
+      "sourceUrl": "https://www.nseindia.com/api/allIndices",
+      "rows": [
+        {
+          "name": "NIFTY 50",
+          "close": 25728.55,
+          "pct": 0.27,
+          "advances": 32.0,
+          "declines": 18.0,
+          "unchanged": 0.0,
+          "asOf": "2026-12-18"
+        },
+        {
+          "name": "NIFTY BANK",
+          "close": 63909.6,
+          "pct": 0.52,
+          "advances": 9.0,
+          "declines": 5.0,
+          "unchanged": 0.0,
+          "asOf": "2026-12-18"
+        },
+        {
+          "name": "NIFTY FINANCIAL SERVICES",
+          "close": 28707.2,
+          "pct": 0.54,
+          "advances": 12.0,
+          "declines": 8.0,
+          "unchanged": 0.0,
+          "asOf": "2026-12-18"
+        },
+        {
+          "name": "NIFTY MIDCAP 100",
+          "close": 62459.7,
+          "pct": 0.57,
+          "advances": 55.0,
+          "declines": 44.0,
+          "unchanged": 1.0,
+          "asOf": "2026-12-18"
+        },
+        {
+          "name": "NIFTY SMALLCAP 100",
+          "close": 20004.2,
+          "pct": 0.83,
+          "advances": 61.0,
+          "declines": 39.0,
+          "unchanged": 0.0,
+          "asOf": "2026-12-18"
+        },
+        {
+          "name": "NIFTY AUTO",
+          "close": 28396.55,
+          "pct": -0.14,
+          "advances": 7.0,
+          "declines": 7.0,
+          "unchanged": 1.0,
+          "asOf": "2026-12-18"
+        },
+        {
+          "name": "NIFTY FMCG",
+          "close": 49103.9,
+          "pct": 0.45,
+          "advances": 9.0,
+          "declines": 6.0,
+          "unchanged": 0.0,
+          "asOf": "2026-12-18"
+        },
+        {
+          "name": "NIFTY IT",
+          "close": 32692.7,
+          "pct": 1.35,
+          "advances": 7.0,
+          "declines": 3.0,
+          "unchanged": 0.0,
+          "asOf": "2026-12-18"
+        },
+        {
+          "name": "NIFTY METAL",
+          "close": 11638.2,
+          "pct": 0.41,
+          "advances": 10.0,
+          "declines": 5.0,
+          "unchanged": 0.0,
+          "asOf": "2026-12-18"
+        },
+        {
+          "name": "NIFTY PHARMA",
+          "close": 31693.9,
+          "pct": 1.48,
+          "advances": 13.0,
+          "declines": 7.0,
+          "unchanged": 0.0,
+          "asOf": "2026-12-18"
+        },
+        {
+          "name": "NIFTY REALTY",
+          "close": 929.7,
+          "pct": -1.83,
+          "advances": 2.0,
+          "declines": 8.0,
+          "unchanged": 0.0,
+          "asOf": "2026-12-18"
+        },
+        {
+          "name": "NIFTY ENERGY",
+          "close": 36566.4,
+          "pct": 0.31,
+          "advances": 21.0,
+          "declines": 19.0,
+          "unchanged": 0.0,
+          "asOf": "2026-12-18"
+        }
+      ]
+    },
+    "institutionalFlows": {
+      "sourceUrl": "https://www.nseindia.com/api/fiidiiTradeReact",
+      "rows": [
+        {
+          "category": "DII",
+          "netCrore": -150.79,
+          "asOf": "2026-12-18"
+        },
+        {
+          "category": "FII/FPI",
+          "netCrore": 4126.17,
+          "asOf": "2026-12-18"
+        }
+      ]
+    }
+  },
+  "errors": [
+    "nifty50: HTTP Error 404: Not Found",
+    "nifty50_alt: HTTP Error 404: Not Found",
+    "bse_sensex_live: Expecting value: line 3 column 1 (char 4)"
+  ],
+  "diagnostics": {
+    "indices": {
+      "type": "dict",
+      "keys": [
+        "advances",
+        "data",
+        "dates",
+        "declines",
+        "timestamp",
+        "unchanged"
+      ],
+      "timestamp": "18-Dec-2026 15:40",
+      "rowKeys": [
+        "advances",
+        "chart30dPath",
+        "chart365dPath",
+        "chartTodayPath",
+        "date30dAgo",
+        "date365dAgo",
+        "declines",
+        "dy",
+        "high",
+        "index",
+        "indexSymbol",
+        "indicativeCASValue",
+        "indicativeClose",
+        "key",
+        "last",
+        "low",
+        "oneMonthAgoVal",
+        "oneWeekAgo",
+        "oneWeekAgoVal",
+        "oneYearAgoVal",
+        "open",
+        "pb",
+        "pe",
+        "perChange30d",
+        "perChange365d",
+        "percentChange",
+        "previousClose",
+        "previousDay",
+        "previousDayVal",
+        "unchanged",
+        "variation",
+        "yearHigh",
+        "yearLow"
+      ],
+      "rowTimestamps": [],
+      "rows": 139
+    },
+    "institutionalFlows": {
+      "type": "list",
+      "rowKeys": [
+        "buyValue",
+        "category",
+        "date",
+        "netValue",
+        "sellValue"
+      ],
+      "rowTimestamps": [
+        "18-Dec-2026"
+      ],
+      "rows": 2
+    },
+    "bhavcopy": {
+      "rows": 3755,
+      "header": "TradDt,BizDt,Sgmt,Src,FinInstrmTp,FinInstrmId,ISIN,TckrSymb,SctySrs,XpryDt,FininstrmActlXpryDt,StrkPric,OptnTp,FinInstrmNm,OpnPric,HghPric,LwPric,ClsPric,LastPric,PrvsClsgPric,UndrlygPric,SttlmPric,OpnIntrst,ChngInOpnIntrst,TtlTradgVol,TtlTrfVal,TtlNbOfTxsExctd,SsnId,NewBrdLotQty,Rmks,Rsvd1,Rsvd2,Rs"
+    },
+    "nifty50list": {
+      "rows": 50,
+      "header": "Company Name,Industry,Symbol,Series,ISIN Code"
+    },
+    "bse_sensex_arch": {
+      "type": "dict",
+      "sample": "{\"Table\": [{\"Day\": 18, \"Month\": \"December\", \"year\": \"2026\", \"Turnover\": \"1234.72\", \"tdate\": \"2026-12-18T00:00:00\", \"I_name\": \"SENSEX \", \"I_open\": 83694.27, \"I_high\": 83987.3, \"I_low\": 83170.22, \"I_close\": 83654.4, \"I_pe\": 21.27, \"I_pb\": 4.51, \"I_yl\": 0.9, \"Turnover_1\": \"1234.72\", \"TOTAL_SHARES_TRADED\": \"1.20\", \"Previousclose\": 83586.55, \"Chg\": 67.85, \"ChgPer\": 0.08117334666, \"Volume\": \"1.20\"}]}"
+    }
+  },
+  "raw": {
+    "/api/allIndices": {
+      "sha256": "0a418216de37ccd7fbe2321a2e908f108259eea812dea08f4c1dea9c01b030c1",
+      "bytes": 117844
+    },
+    "/api/fiidiiTradeReact": {
+      "sha256": "590cd0641ea12329bd36b652cf533fd8f75507ba438c01c899a4487420459533",
+      "bytes": 216
+    },
+    "bhavcopy": {
+      "sha256": "264a4c7d71ec6c091b97cf3655b252220e3eb1814d690fe8ff6951e0f9056a03",
+      "bytes": 646065
+    },
+    "nifty50list": {
+      "sha256": "f5ba4027d935ae72879d5c24bbebf0e8439ec8ed504ffdf4175fde69206244b3",
+      "bytes": 3344
+    },
+    "bse_sensex_arch": {
+      "sha256": "86be25718d522eb20e657a2c1d3f4da9e9296467aaf28d8d58c171bc59e5f3d6",
+      "bytes": 364
+    }
+  }
+}
